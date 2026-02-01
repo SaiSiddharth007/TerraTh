@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "AI-powered smart farming platform for Indian farmers. Get crop recommendations, pest control advice, and optimize your agricultural yields.",
   keywords: ["farming", "agriculture", "crop advisory", "smart farming", "AI", "India"],
-    generator: 'v0.app'
+    
 }
 
 export const viewport = {
